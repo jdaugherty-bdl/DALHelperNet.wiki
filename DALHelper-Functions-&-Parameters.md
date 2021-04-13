@@ -1,5 +1,6 @@
 Functions (more details coming soon)
-DALHelper.DoDatabaseWork<T>(ConnectionEnum, Query, Parameters)
+
+`DALHelper.DoDatabaseWork<T>(ConnectionEnum, Query, Parameters)
 DALHelper.DoDatabaseWork<T>(Connection, Query, Parameters, [Transaction])
 
 Parameters
